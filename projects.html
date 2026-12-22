@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Alan Guadron</title>
+<meta name="description" content="A closer look at the projects I have built.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav dark">
+  <div class="wrap">
+    <a class="brand" href="index.html">Alan Guadron | My Digital Portfolio</a>
+    <button class="toggle" id="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="contact.html" class="btn">Contact me</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="page-hero dark">
+  <div class="wrap">
+    <h1>Projects</h1>
+    <p>A closer look at what I’ve built and how.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+  <article class="project">
+    <div class="media"><img class="slot" src="images/safepulse_alert.jpg" alt="SafePulse - Alert"></div>
+    <div>
+      <h2>SafePulse - Pulse Monitor and Alert System</h2>
+      <p>As a form to combat any second-hand effects of Dementia, SafePulse was developed to provide real-time 
+        monitoring and timely alerts to caregivers and patients. Using an ESP32 microcontroller and SparkFun Pulse 
+        Sensor, the device continuously measures the user's blood flow to calculate the pulse and displays an alert on 
+        an OLED screen if the pulse falls outside of a safe range.
+      </p>
+      <ul class="chips"><li>Arduino IDE</li><li>ESP32</li><li>SparkFun Pulse Sensor</li></ul>
+      <!--
+      <div class="links"><a href="#">View live</a><a href="#">Source code</a></div>
+      -->
+    </div>
+  </article>
+  <article class="project">
+    <div class="media"><img class="slot" src="images/keychain_hardware_prototype.png" alt="Buddy - Electronic Keychain"></div>
+    <div>
+      <h2>Buddy - Electronic Keychain</h2>
+      <p>As a creative project, I designed and built an electronic keychain that featured a "live" 
+        face that would suddenly change expression. As a challenge, I designed the expressions through a modeling 
+        program that converted images to its respective 128x64 pixel representation. The keychain was built using an
+        ESP32 microcontroller and an OLED display, with a 3D printed case to house the components. 
+        The keychain was programmed to randomly change expressions every few seconds, and is currently in the works to
+        implement an IMU sensor to detect motion and change expressions.
+      </p>
+      <ul class="chips"><li>Arduino IDE</li><li>OLED Bitmap Converter</li><li>Computer-Aided Design</li></ul>
+      <!--
+      <div class="links"><a href="#">View live</a><a href="#">Source code</a></div>
+    -->
+    </div>
+  </article>
+  <article class="project">
+    <div class="media"><img class="slot" src="images/sots_robot_2025.jpg" alt="competition robot for stem on the sidelines 2025"></div>
+    <div>
+      <h2>Justin Express - STEM on the Sidelines Competition 2025</h2>
+      <p>For the competition STEM on the Sidelines, I designed and built a car that could navigate autonomously using 
+        a combination of sensors and a microcontroller. Using a goBuilda pinpoint computer/odometry pods and ultrasonic 
+        sensor connected to an Arduino Mega, the car was able to detect obstacles and adjust its path accordingly, as well 
+        as readjust its direction using a proportional loop to account for slight deviations from its original direction.
+      </p>
+      <p>As a result of this project, I gained valuable experience in sensor integration and autonomous navigation systems.
+         The project was a success, and earned the 3rd place award in the competition, demonstrating the effectiveness of the 
+         design and implementation.
+      </p>
+      <ul class="chips"><li>Arduino</li><li>goBuilda</li><li>Computer-Aided Design</li></ul>
+      <!--
+      <div class="links"><a href="#">View live</a><a href="#">Source code</a></div>
+    -->
+    </div>
+  </article>
+  <article class="project">
+    <div class="media"><img class="slot" src="images/sots_robot_2026.jpg" alt="competition robot for stem on the sidelines 2026"></div>
+    <div>
+      <h2>Justin Express - STEM on the Sidelines Competition 2026</h2>
+      <p>For the 2026 competition, I was tasked with designing and building a car that could autonomously navigate to a 
+        foam football on a tee, pick it up, and launch it either onto a target or as far as possible. Using a combination
+        of servo and goBuilda DC motors, a buck converter, and Arduino Mega, the car was able to pick up the ball via a 3D 
+        printed claw, and move it up to a pair of flying wheels that could launch the ball over 10 yards away, or onto a 
+        target via lowered power. Using previously experience, a pinpoint computer was used to navigate the car to the ball.
+      </p>
+      <p>This year, I learned a lot about Electrical Wiring and Power Management, through having to design and implement the 
+        power distribution system for the car, using a buck converter and motor drivers to ensure that the motors recieved the 
+        correct voltage and current, as well as maintain a signal to the microcontroller. The car was able to earn 3rd place
+        in the competition.
+      </p>
+      <ul class="chips"><li>Arduino</li><li>goBuilda</li><li>Computer-Aided Design</li></ul>
+      <!--
+      <div class="links"><a href="#">View live</a><a href="#">Source code</a></div>
+    -->
+    </div>
+  </article>
+  </div>
+</section>
+
+<section class="block cta" id="contact">
+  <div class="wrap">
+    <div class="cta-card dark">
+      <svg class="cta-mtn" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300V190L160 110 280 170 460 40 620 150 760 90 940 190 1100 120 1260 180 1440 100V300Z" fill="#0b2a5b" opacity=".55"/><path d="M0 300V240L220 190 400 230 600 170 820 240 1020 200 1240 245 1440 205V300Z" fill="#0b2a5b"/></svg>
+      <div class="cta-body">
+        <h2>Let’s work together!</h2>
+        <p class="lead">Tell me about your project or send a quick hello. I’d love to hear what you’re building.</p>
+        <div class="cta-actions">
+          <a class="btn" href="mailto:fakemail@example.com">Email me</a>
+          <a class="btn ghost" href="contact.html">Send a message</a>
+        </div>
+        <ul class="cta-links">
+          <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/">GitHub</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span>, Made by Alan Guadron</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
