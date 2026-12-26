@@ -4,7 +4,7 @@
 This is my own portfolio, built from scratch, showcasing all of my current and recent work so far, 
 including personal projects or competition projects. 
 
-If you'd like to see the site itself, you can do so [here](gualan479-byte.github.io)
+If you'd like to see the site itself, you can do so [here](https://gualan479-byte.github.io)
 
 I really love computer science, and I really wanted to show that through this portfolio. 
 
